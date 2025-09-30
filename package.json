@@ -15,7 +15,7 @@
     "@ai-sdk/openai": "^1.1.13",
     "@ai-sdk/xai": "^1.1.11",
     "@inquirer/prompts": "^7.3.2",
-    "ai": "^4.1.45",
+    "ai": "^5.0.59",
     "apify-client": "^2.8.4",
     "cli-progress": "^3.12.0",
     "fs-extra": "^11.2.0",
